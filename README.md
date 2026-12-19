@@ -36,4 +36,4 @@ Ces projets universitaires ont été réalisés en binôme. Chaque dépôt prés
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/mohamed-said-goubrid) · [Courriel](mailto:mohamedsaid.goubrid@outlook.fr)
+[LinkedIn](https://linkedin.com/in/mohamed-said-goubrid) · [mohamedsaid.goubrid@outlook.fr](mailto:mohamedsaid.goubrid@outlook.fr)
