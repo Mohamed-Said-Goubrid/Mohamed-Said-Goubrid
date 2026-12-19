@@ -17,6 +17,15 @@ Je m’intéresse au développement logiciel, aux applications web et à la conc
 
 Ces projets universitaires ont été réalisés en binôme. Chaque dépôt présente le contexte et les éléments disponibles.
 
+## Essayer les projets
+
+- [Moteur C — lancer une recherche dans le navigateur](https://mohamed-said-goubrid.github.io/moteur-raisonnement-c/)
+- [Zooland — explorer la démonstration interactive](https://mohamed-said-goubrid.github.io/zooland-gestion-zoo/) avec des données fictives
+- [Suivi des stages MIAGE — parcourir le scénario et les diagrammes](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/)
+- [Montre Java — télécharger la version Windows 64 bits](https://github.com/Mohamed-Said-Goubrid/simulateur-montre-connectee-java/raw/main/applications/simulateur-montre-windows-x64.zip)
+
+Pour la montre, extraire l’archive puis lancer `SimulateurMontre.exe`. Le dépôt fournit aussi un fichier Java pour Linux et macOS.
+
 ## Aperçu du simulateur
 
 <a href="https://github.com/Mohamed-Said-Goubrid/simulateur-montre-connectee-java"><img src="https://raw.githubusercontent.com/Mohamed-Said-Goubrid/simulateur-montre-connectee-java/main/docs/apercu.png" width="650" alt="Aperçu de l’interface du simulateur de montre"></a>
