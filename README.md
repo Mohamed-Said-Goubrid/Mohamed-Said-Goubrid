@@ -30,7 +30,7 @@ J’ai réalisé ces projets universitaires en binôme. Les liens permettent de 
     Une application de gestion de zoo en PHP et SQL<br><a href="https://mohamed-said-goubrid.github.io/zooland-gestion-zoo/">Essayer la démo</a>
   </td>
   <td width="50%" valign="top">
-    <a href="https://github.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage"><img width="340" src="https://raw.githubusercontent.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage/main/assets/visuel-projet.svg" alt="Suivi des stages MIAGE"></a><br>
+    <a href="https://github.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage"><img width="340" src="https://raw.githubusercontent.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage/main/assets/apercu-miage-suivi-pro.png" alt="Suivi des stages MIAGE"></a><br>
     <a href="https://github.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage">Suivi des stages MIAGE</a><br>
     L’analyse des besoins et la maquette d’une plateforme de suivi<br><a href="https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/">Voir le parcours et les diagrammes</a>
   </td>
