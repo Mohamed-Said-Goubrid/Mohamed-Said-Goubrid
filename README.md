@@ -37,6 +37,32 @@ J’ai réalisé ces projets universitaires en binôme. Les liens permettent de 
   </tr>
 </table>
 
+## Détail des projets
+
+### Montre connectée
+
+Avec Java Swing, nous avons créé un simulateur de cadran. On choisit l’affichage analogique, numérique ou mixte, puis on ajoute des éléments comme la date et la batterie. On peut les déplacer et enregistrer la configuration.
+
+[Sources et lancement du simulateur](https://github.com/Mohamed-Said-Goubrid/simulateur-montre-connectee-java)
+
+### Moteur de raisonnement
+
+Nous avons écrit deux programmes en C qui cherchent un objectif à partir de faits et de règles. La deuxième version revient à un état précédent lorsqu’une piste est bloquée. Les exemples couvrent notamment les blocs et la traversée du loup, de la chèvre et du chou.
+
+[Sources et exemples du moteur](https://github.com/Mohamed-Said-Goubrid/moteur-raisonnement-c)
+
+### Zooland
+
+Nous avons conçu une application PHP et SQL pour suivre les animaux, leurs soins, leur nourriture et les activités du zoo. La base relie aussi les enclos, les réparations et les parrainages. La démonstration utilise SQLite dans le navigateur, tandis que le projet universitaire utilise Oracle.
+
+[Sources et démonstration de Zooland](https://github.com/Mohamed-Said-Goubrid/zooland-gestion-zoo)
+
+### Suivi des stages MIAGE
+
+Nous avons étudié les besoins liés au suivi des stages et de l’alternance à l’UPJV. Nous avons décrit la planification des visites et le suivi des comptes rendus avec des diagrammes UML et une maquette Figma.
+
+[Documents et parcours de démonstration](https://github.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage)
+
 ## Mes compétences
 
 - **Développement** · Java, PHP, C, JavaScript, Bash, OCaml, HTML et CSS
