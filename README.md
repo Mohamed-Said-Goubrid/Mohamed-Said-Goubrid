@@ -41,11 +41,17 @@ J’ai réalisé ces projets universitaires en binôme. Les liens permettent de 
 
 ### Montre connectée
 
+<a href="https://github.com/Mohamed-Said-Goubrid/simulateur-montre-connectee-java"><img width="180" src="https://raw.githubusercontent.com/Mohamed-Said-Goubrid/simulateur-montre-connectee-java/main/docs/apercu.png" alt="Aperçu du simulateur de montre"></a>
+
+
 Avec Java Swing, nous avons créé un simulateur de cadran. On choisit l’affichage analogique, numérique ou mixte, puis on ajoute des éléments comme la date et la batterie. On peut les déplacer et enregistrer la configuration.
 
 [Sources et lancement du simulateur](https://github.com/Mohamed-Said-Goubrid/simulateur-montre-connectee-java)
 
 ### Moteur de raisonnement
+
+<a href="https://github.com/Mohamed-Said-Goubrid/moteur-raisonnement-c"><img width="180" src="https://raw.githubusercontent.com/Mohamed-Said-Goubrid/moteur-raisonnement-c/main/assets/visuel-projet.svg" alt="Aperçu du moteur de raisonnement"></a>
+
 
 Nous avons écrit deux programmes en C qui cherchent un objectif à partir de faits et de règles. La deuxième version revient à un état précédent lorsqu’une piste est bloquée. Les exemples couvrent notamment les blocs et la traversée du loup, de la chèvre et du chou.
 
@@ -53,11 +59,17 @@ Nous avons écrit deux programmes en C qui cherchent un objectif à partir de fa
 
 ### Zooland
 
+<a href="https://github.com/Mohamed-Said-Goubrid/zooland-gestion-zoo"><img width="180" src="https://raw.githubusercontent.com/Mohamed-Said-Goubrid/zooland-gestion-zoo/main/docs/images/Nature.jpeg" alt="Illustration du projet Zooland"></a>
+
+
 Nous avons conçu une application PHP et SQL pour suivre les animaux, leurs soins, leur nourriture et les activités du zoo. La base relie aussi les enclos, les réparations et les parrainages. La démonstration utilise SQLite dans le navigateur, tandis que le projet universitaire utilise Oracle.
 
 [Sources et démonstration de Zooland](https://github.com/Mohamed-Said-Goubrid/zooland-gestion-zoo)
 
 ### Suivi des stages MIAGE
+
+<a href="https://github.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage"><img width="180" src="https://raw.githubusercontent.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage/main/assets/apercu-miage-suivi-pro.png" alt="Aperçu de la maquette MIAGE"></a>
+
 
 Nous avons étudié les besoins liés au suivi des stages et de l’alternance à l’UPJV. Nous avons décrit la planification des visites et le suivi des comptes rendus avec des diagrammes UML et une maquette Figma.
 
